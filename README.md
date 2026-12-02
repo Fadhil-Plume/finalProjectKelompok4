@@ -10,5 +10,3 @@ Anggota kelompok:
 4. Rahma Khairun Nisa (26/585358/PA/24600)
 5. Kumara Vishnu Widyadhana (26/588876/PA/24846)
 6. Nadia Pricilia Syahfitri (26/580883/PA/24346)
-
-Video Explanation Link : https://drive.google.com/file/d/1xoCL3MUeB823Eqp-ADqOXhWzGukmRenC/view?usp=drivesdk
